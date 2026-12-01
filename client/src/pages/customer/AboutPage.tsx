@@ -74,9 +74,10 @@ export default function AboutPage() {
           </p>
           <Link
             to="/book"
-            className="mt-5 inline-block rounded-md bg-card px-6 py-3 text-sm font-semibold text-violet-700 dark:text-violet-400 transition-colors hover:bg-violet-50 dark:hover:bg-violet-500/20"
+            className="neon-btn group inline-flex items-center gap-2 rounded-full border-2 mt-4 px-9 py-3 text-sm font-semibold tracking-wide"
           >
             Book Your Event
+
           </Link>
         </div>
       </div>
